@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Count rectangles, trace a fence and find paths. Three free bilingual math warm-ups with printable teacher keys for grades 3–5.">
+<meta property="og:title" content="Grid Finch | Three free math talks">
+<meta property="og:description" content="Count rectangles, trace a fence and find paths. Three free bilingual math warm-ups with printable teacher keys for grades 3–5.">
+<meta property="og:image" content="https://a16496528.github.io/grid-finch/window.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://a16496528.github.io/grid-finch/window.png">
+<title>Grid Finch | Three free math talks</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20154%20125%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20stroke%3D%22%23132b42%22%20stroke-width%3D%224.3%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%0A%3Cpath%20d%3D%22M70%2096v20l-9%205m9-5%2010%205m14-25v20l-7%205m7-5%2010%205%22%2F%3E%0A%3Cpath%20d%3D%22M47%2083%205%2066l19%2029%2030%202%22%20fill%3D%22%232252cd%22%2F%3E%0A%3Cpath%20d%3D%22M119%2041%20149%2052l-26%2011%22%20fill%3D%22%23ff8750%22%2F%3E%0A%3Cpath%20d%3D%22M23%2076Q48%2073%2060%2041Q75%2010%20103%2017Q129%2022%20130%2053Q130%20100%2090%20106Q54%20112%2023%2076Z%22%20fill%3D%22%23ffcf42%22%2F%3E%0A%3Cpath%20d%3D%22M72%2037Q69%2024%2081%206l9%2011%2010-14%209%2015%22%20fill%3D%22%23ffcf42%22%2F%3E%0A%3Cpath%20d%3D%22M60%2091Q90%2090%2092%2068Q72%2049%2043%2068L23%2076Q39%2092%2060%2091Z%22%20fill%3D%22%232252cd%22%2F%3E%0A%3Cpath%20d%3D%22M45%2078q11%206%2021%203%22%20stroke%3D%22%23a3e4ce%22%2F%3E%0A%3Ccircle%20cx%3D%22111%22%20cy%3D%2241%22%20r%3D%225%22%20fill%3D%22%23132b42%22%20stroke%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M105%2060q-7%205-12-1%22%20stroke%3D%22%23c7552a%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E%0A">
+<style>*{box-sizing:border-box}
+:root{--ink:#132b42;--blue:#2252cd;--sky:#e6f3ff;--muted:#40596b;--sun:#ffcf42;--mint:#a3e4ce;--pale:#f1f6fa;--line:#b6cbd9}
+body{margin:0;background:var(--sky);color:var(--ink);font:500 18px/1.5 "Avenir Next","Trebuchet MS",Arial,"PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+button,a,summary{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button,a.file{display:inline-flex;align-items:center;justify-content:center;gap:.45em;min-height:44px;padding:.52rem 1.08rem;font-size:1rem;font-weight:700;background:white;border:1.5px solid var(--ink);border-radius:11px;text-decoration:none}
+button:disabled{opacity:.4;cursor:default} button:hover:not(:disabled),a.file:hover{box-shadow:0 3px 0 var(--ink);transform:translateY(-1px)}button:active:not(:disabled),a.file:active{box-shadow:none;transform:translateY(1px)}
+:focus-visible{outline:3px solid #b34a1a;outline-offset:4px}
+.dark{color:white;background:var(--ink)}.blue{color:white;background:var(--blue);border-color:var(--blue)}
+.wrap{width:min(1140px,90%);margin:auto}
+.mast,.rail,.top,.tools,.brand,nav,.turn,.actions,.shelf-title,.downloads,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mast{padding:19px 0;border-bottom:1px solid #132b4233}
+.brand{gap:9px;font-size:1.58rem;font-weight:800;letter-spacing:-.035em}
+.brand span{display:flex;width:46px}
+nav button svg,.actions svg,.file svg{width:19px;height:19px;flex:none}
+#lang,.turn button,.tools button{background:transparent;border:none;padding:.35rem .45rem;border-radius:7px}
+#lang:hover,.turn button:hover:not(:disabled),.tools button:hover:not(:disabled){background:#132b4210;box-shadow:none;transform:none}
+#lang{font-weight:600}
+.rail{padding:24px 0 0}
+#series{color:var(--blue);font-size:1rem;font-weight:700}
+.turn{font-size:1rem;font-weight:650;font-variant-numeric:tabular-nums;gap:9px}
+.turn button{font-size:.96rem}
+#position{padding:0 .4em;min-width:4rem;text-align:center}
+.lesson{display:grid;grid-template-columns: .91fr 1.09fr;column-gap:6%;grid-template-rows:auto 1fr;align-items:start;padding:clamp(28px,4vw,56px) 0 68px}
+.question{padding:10px 0 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(3.4rem,5.1vw,4.55rem);line-height:1.01;letter-spacing:-.038em;font-weight:750;text-wrap:balance}
+:lang(zh-Hans) h1{line-height:1.18;letter-spacing:-.025em}
+h2{font-size:1.56rem;line-height:1.18;letter-spacing:-.04em;font-weight:800}
+#rules{font-size:1.35rem;line-height:1.44;max-width:25em;margin-top:1.3rem;color:#304d66}
+.paper{position:relative;grid-column:2;grid-row:1/3;background:white;border:2.5px solid var(--ink);border-radius:24px;padding:15px 24px 18px;box-shadow:0 7px 0 var(--ink);align-self:start}
+.perch{width:88px;position:absolute;left:11%;bottom:calc(100% - 6px);pointer-events:none;line-height:0}
+.perch svg{width:100%}
+.top{gap:4px}
+#counter{background:var(--sun);padding:5px 13px;transform:rotate(-2deg);font-weight:800;border-radius:5px;line-height:1.25;font-size:1.13rem}
+.tools{gap:3px}
+.tools button{display:inline-flex;align-items:center;font-size:.95rem}
+#canvas{position:relative;max-width:100%;margin:5px auto 0;background-image:radial-gradient(#d1e2ee 1.3px,transparent 1.5px);background-size:16px 16px;border-radius:13px;isolation:isolate}
+#canvas>svg{display:block;width:100%;height:auto;overflow:visible}
+.node{position:absolute;min-height:0;transform:translate(-50%,-50%);border:none;border-radius:50%;padding:0;background:none;color:var(--ink)}
+.node:hover:not(:disabled),.node:active:not(:disabled){box-shadow:none;transform:translate(-50%,-50%);background:rgba(34,82,205,.15)}
+.node:focus-visible{outline-offset:-3px}
+.node.tile{border-radius:3px}
+#status{font-weight:650;color:var(--muted);text-align:center;line-height:1.4;font-size:1.04rem;min-height:1.55em;margin:11px auto 2px}
+#history:empty{display:none}#history{max-height:104px;overflow:auto;padding:6px 0;margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+#history button,#sizes button{min-height:36px;font-size:.94rem;padding:5px 10px;font-variant-numeric:tabular-nums;border:1px solid #a0b4c4;background:#f5faff}
+#history button.active,#sizes button.active{background:var(--mint);border:1px solid var(--ink)}
+.explain{padding-top:27px}
+.actions,.downloads{justify-content:flex-start;flex-wrap:wrap}
+.actions button{padding:.76rem 1.28rem;min-height:52px;font-size:1.08rem}
+#hinttext,#solution{margin-top:20px;line-height:1.5}
+#hinttext{padding:0 0 0 14px;border-left:5px solid var(--sun)}
+#total{margin-bottom:.6rem}
+#sizes{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+#sizes:empty{display:none}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+summary{font-size:1.02rem;font-weight:700;color:#173eaa}details p{margin-top:.55rem;font-size:1.03rem}
+.shelf{background:#fff;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);padding:36px 0 45px}
+.shelf-title{margin:0 0 23px}
+#note{font-size:1rem;color:var(--muted)}
+.week{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week.full{grid-template-columns:repeat(5,minmax(0,1fr))}
+.menuitem{flex:1;width:100%;padding:13px 15px;text-align:left;background:#f6f9fc;border:1.5px solid #c8d7e1;justify-content:flex-start;gap:12px;line-height:1.25}
+.menuitem svg{width:82px;flex:none}
+.full .menuitem{flex-direction:column;align-items:start}
+.full .menuitem svg{width:110px;align-self:center}
+.menuitem[aria-current=true]{background:#eaf2ff;border:2px solid var(--blue)}
+.menuitem small{display:block;font-size:.88rem;font-weight:600;color:#49667c;margin-bottom:4px}
+.weekname{margin:25px 0 8px;font-size:1rem;letter-spacing:0}
+.teacher{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:48px 0}
+.teacher p,.modal p{color:var(--muted);margin:.65rem 0 1.1rem;font-size:1.08rem}
+footer{border-top:1px solid var(--line);padding:23px 0 34px;font-size:.92rem;color:var(--muted)}
+dialog{border:2px solid var(--ink);border-radius:18px;padding:28px;max-width:min(460px,90vw);color:var(--ink)}
+dialog::backdrop{background:#132b4288}
+#close{margin-top:20px}
+[hidden]{display:none!important}
+@media(min-width:901px) and (max-width:1100px){.lesson{column-gap:4%}.menuitem{padding:11px;gap:8px}.menuitem svg{width:66px}h1{font-size:3.3rem}.perch{width:70px}}
+@media(max-width:900px){
+ .wrap{width:min(92%,660px)}.lesson{grid-template-columns:1fr;gap:0;padding:18px 0 40px}
+ .paper{width:100%;grid-column:1;grid-row:2;padding:10px 18px 14px;margin-top:24px;box-shadow:0 5px 0 var(--ink)}
+ .perch{display:none}.rail{padding-top:10px}.question{padding-top:0}
+ h1{font-size:clamp(2.2rem,6.4vw,3.1rem);line-height:1.05}
+ #rules{font-size:1.13rem;margin-top:12px;max-width:100%}
+ .explain{padding-top:24px}.teacher{grid-template-columns:1fr;gap:18px;padding:32px 0}
+ .week,.week.full{grid-template-columns:1fr;gap:10px}
+ .full .menuitem{flex-direction:row;align-items:center}.full .menuitem svg,.menuitem svg{width:70px}
+ .menuitem{padding:6px 15px}
+ #canvas{max-width:440px}.shelf-title{align-items:start;flex-direction:column;gap:5px}.shelf{padding:28px 0}
+ .mast{padding:12px 0}footer{align-items:start;flex-direction:column}
+}
+@media(max-width:540px){
+ .brand{font-size:1.25rem;gap:4px}.brand span{width:35px}
+ .mast,nav,.turn,.actions{gap:6px}.mast button{font-size:.94rem;padding:.46rem .65rem;min-height:42px}
+ .rail{gap:0}#series,.turn button,#position{font-size:.91rem}
+ .turn button{padding:.25rem}#position{padding:0;min-width:3rem}
+ .paper{padding:8px 11px 14px;margin-top:16px;border-radius:18px}
+ .top{padding:0 3px}.tools button{font-size:.92rem}
+ #counter{font-size:1rem;padding:5px 10px}
+ .actions button{flex:auto;padding:.6rem .42rem;font-size:1rem;min-height:48px}
+ #status{font-size:1rem}#history{max-height:84px}
+ .lesson{padding-top:10px}.menuitem{font-size:1.05rem}
+}
+@media(max-width:375px){.mast button svg{display:none}.brand{font-size:1.12rem}#series,.turn button,#position{font-size:.83rem}.actions button{font-size:.93rem}.mast button{padding:.3rem .46rem}}
+@media print{body{background:#fff}nav,.turn,.tools,.actions,.shelf,.teacher,footer,.perch,dialog,#history,#status,.node{display:none!important}.lesson{display:block}.paper{margin:2rem 0;box-shadow:none;break-inside:avoid}h1{font-size:32pt}#canvas{width:360px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+  <div class="brand"><span aria-hidden="true"><svg viewBox="0 0 154 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#132b42" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 96v20l-9 5m9-5 10 5m14-25v20l-7 5m7-5 10 5"/>
+<path d="M47 83 5 66l19 29 30 2" fill="#2252cd"/>
+<path d="M119 41 149 52l-26 11" fill="#ff8750"/>
+<path d="M23 76Q48 73 60 41Q75 10 103 17Q129 22 130 53Q130 100 90 106Q54 112 23 76Z" fill="#ffcf42"/>
+<path d="M72 37Q69 24 81 6l9 11 10-14 9 15" fill="#ffcf42"/>
+<path d="M60 91Q90 90 92 68Q72 49 43 68L23 76Q39 92 60 91Z" fill="#2252cd"/>
+<path d="M45 78q11 6 21 3" stroke="#a3e4ce"/>
+<circle cx="111" cy="41" r="5" fill="#132b42" stroke="none"/>
+<path d="M105 60q-7 5-12-1" stroke="#c7552a"/>
+</g></svg>
+</span>Grid Finch</div>
+  <nav><button id="lang" lang="zh-Hans">中文</button><button id="print" class="dark"></button></nav>
+</div></header>
+<main>
+ <div class="wrap">
+  <div class="rail"><span id="series"></span><div class="turn"><button id="prev"></button><span id="position"></span><button id="next"></button></div></div>
+  <section class="lesson">
+    <div class="question"><h1 id="prompt"></h1><p id="rules"></p></div>
+    <section class="paper" aria-label="Grid" id="paper">
+      <div class="perch" aria-hidden="true"><svg viewBox="0 0 154 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#132b42" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 96v20l-9 5m9-5 10 5m14-25v20l-7 5m7-5 10 5"/>
+<path d="M47 83 5 66l19 29 30 2" fill="#2252cd"/>
+<path d="M119 41 149 52l-26 11" fill="#ff8750"/>
+<path d="M23 76Q48 73 60 41Q75 10 103 17Q129 22 130 53Q130 100 90 106Q54 112 23 76Z" fill="#ffcf42"/>
+<path d="M72 37Q69 24 81 6l9 11 10-14 9 15" fill="#ffcf42"/>
+<path d="M60 91Q90 90 92 68Q72 49 43 68L23 76Q39 92 60 91Z" fill="#2252cd"/>
+<path d="M45 78q11 6 21 3" stroke="#a3e4ce"/>
+<circle cx="111" cy="41" r="5" fill="#132b42" stroke="none"/>
+<path d="M105 60q-7 5-12-1" stroke="#c7552a"/>
+</g></svg>
+</div>
+      <div class="top"><strong id="counter" aria-live="polite"></strong><div class="tools"><button id="undo"></button><button id="clear"></button></div></div>
+      <div id="canvas"></div>
+      <p id="status" role="status"></p>
+      <div id="history"></div>
+    </section>
+    <div class="explain">
+      <div class="actions"><button id="hint" aria-expanded="false" aria-controls="hinttext"></button><button id="show" class="blue" aria-expanded="false" aria-controls="solution"></button></div>
+      <p id="hinttext" hidden></p>
+      <div id="solution" hidden><h2 id="total"></h2><p id="method"></p><div id="sizes"></div>
+      <details id="extra"><summary id="ask"></summary><p id="key"></p></details></div>
+    </div>
+  </section>
+ </div>
+ <div class="shelf"><div class="wrap">
+  <div class="shelf-title"><h2 id="sets"></h2><span id="note"></span></div>
+  <div id="list"></div>
+ </div></div>
+ <section class="wrap teacher">
+   <div><h2 id="lead"></h2><p id="plan"></p></div>
+   <div><h2 id="sheets"></h2><p id="format"></p><div class="downloads" id="downloads"></div></div>
+ </section>
+</main>
+<footer class="wrap"><span id="foot"></span><span id="privacy"></span></footer>
+<dialog id="printdlg"><div class="modal"><h2 id="printtitle"></h2><p id="printblurb"></p><div id="links" class="downloads"></div><button id="close"></button></div></dialog>
+<noscript>Enable JavaScript for the interactive board. 请启用 JavaScript。</noscript>
+<script>const LESSONS=[{"kind":"rect","w":3,"h":2,"name":["The six-pane window","六格窗户"],"prompt":["How many rectangles are hiding here?","这里藏了多少个长方形？"],"hint":["Count squares too. Pick a height, then slide each width across every row.","正方形也算。固定高度，再把每种宽度的框从左向右滑动。"],"answer":18,"method":["Pick two of the 4 vertical lines (6 pairs), then two of the 3 horizontal lines (3 pairs). Each choice frames one rectangle. 6 × 3 = 18.","4 条竖线里选两条有 6 种，3 条横线里选两条有 3 种。每个组合恰好围成一个框，所以有 6 × 3 = 18 个。"],"follow":["How many of these rectangles are squares?","其中有多少个是正方形？"],"key":["6 + 2 = 8 squares.","按边长分组，有 6 + 2 = 8 个。"],"groups":[{"w":1,"h":1,"n":6},{"w":2,"h":1,"n":4},{"w":3,"h":1,"n":2},{"w":1,"h":2,"n":3},{"w":2,"h":2,"n":2},{"w":3,"h":2,"n":1}],"id":1,"rules":["Use the grid lines. Squares count as rectangles.","只沿格线围，正方形也算。"]},{"kind":"fence","w":3,"h":2,"name":["The open gate","敞开的门"],"prompt":["How long is the fence?","围栏一共多长？"],"hint":["Trace the two inside corners too. A shared edge needs no fence.","别漏掉凹进去的两个角。砖与砖贴合的边无需围栏。"],"answer":12,"method":["5 tiles have 20 sides in all. Each of the 4 joins hides two sides. Count every exposed edge, even around holes. 20 − 2 × 4 = 12 units.","5 块砖一共有 20 条边，4 处拼接各遮住两条边。包括洞口，外露的边共 20 − 2 × 4 = 12 个单位。"],"follow":["Add one tile touching just one full side. What is the new perimeter?","再贴一块砖，只接触一条完整的边。新周长是多少？"],"key":["Four new sides, two hidden. 12 + 2 = 14 units.","新增 4 条边，遮住 2 条。12 + 2 = 14 个单位。"],"rows":["###","#.#"],"sides":[[0,0,0,1],[0,0,1,0],[0,1,0,2],[1,1,1,2],[0,2,1,2],[1,0,2,0],[1,1,2,1],[2,0,3,0],[3,0,3,1],[2,1,2,2],[3,1,3,2],[2,2,3,2]],"id":2,"rules":["One tile edge is 1 unit. Fence every blue edge that touches empty space, including holes.","每条边长 1。蓝砖外露的边都要围，包括洞口。"]},{"kind":"route","w":3,"h":2,"name":["Road closed","此路不通"],"prompt":["How many routes reach B?","从 A 到 B 有几种走法？"],"hint":["Mark every way into a dot. Start with the top edge and the left edge.","先标最上边和最左边，再看每个点可以从哪里来。"],"answer":4,"method":["Write 1 at A. Each open dot gets the sum from its left and above. A closed dot contributes zero. B gets 2 + 2 = 4.","A 点写 1。每个可走的点取左边与上方数字之和，封闭点记 0。终点是 2 + 2 = 4。"],"follow":["If every dot were open, how many routes would there be?","如果没有封闭的点，有多少种走法？"],"key":["Use the same sums with no blocks. The end gets 10.","不封点，用同样的方法相加，终点是 10。"],"blocked":[[1,1]],"values":[[1,1,1,1],[1,0,1,2],[1,1,2,4]],"id":3,"rules":["Start at A. Move one step right or down. Avoid any crossed dots.","从 A 出发，每次向右或向下走一格，避开打叉的点。"]}];const DEMO=true;const LINKS=[["US Letter", "https://github.com/a16496528/grid-finch/releases/download/sample-v1/Grid-Finch-Free-Letter.pdf"], ["A4", "https://github.com/a16496528/grid-finch/releases/download/sample-v1/Grid-Finch-Free-A4.pdf"]];
+'use strict';
+const $=id=>document.getElementById(id);
+const icon=(d)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';
+const printIcon=icon("M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1");
+const bulb=icon("M9 17v-1a7 7 0 1 1 6 0v1zm0 4h6");
+const ticks=icon("M3 12l6 6L21 6");
+const down=icon("M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5");
+let lang=(new URLSearchParams(location.search).get('lang')||navigator.language).startsWith('zh')?1:0;
+let current=Number(location.hash.slice(1))-1;
+if(!LESSONS[current])current=0;
+let q,log=[],start=null,focus=-1,proof=false,tip=false,group=-1,notice=null;
+const t=(en,zh)=>lang?zh:en, choose=(a)=>a[lang];
+const txt=(id,en,zh)=>$(id).textContent=t(en,zh);
+const ink='#132b42',blue='#2252cd',gold='#ffcf42',mint='#a3e4ce';
+const line=(a,b,c,d,color=ink,thick=3,addon='')=>'<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+color+'" stroke-width="'+thick+'" stroke-linecap="round" '+addon+'/>';
+const box=(x,y,w,h,fill,extra='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+extra+'/>';
+const dot=(x,y,r,fill,extras='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" '+extras+'/>';
+const mark=(x,y,v,size=21,fill=ink)=>'<text x="'+x+'" y="'+(y+size*.34)+'" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="'+size+'" fill="'+fill+'">'+v+'</text>';
+const same=(a,b)=>a&&b&&a.length===b.length&&a.every((v,i)=>v===b[i]);
+const has=(list,p)=>list.some(s=>same(s,p));
+const label=(n,a,b,c)=>t(n+' '+(n===1?a:b),n+' '+c);
+function paint(l,mini=false){
+  const {w,h,kind}=l, view=proof&&!mini, moves=mini?[]:log;
+  const unit=Math.min(402/w,242/h), X=i=>250+(i-w/2)*unit,Y=j=>162+(j-h/2)*unit;
+  let art='',targets='';
+  function hit(x,y,pos,large=false){
+    if(mini||view)return;
+    const x0=pos?X(x):X(x+.5),y0=pos?Y(y):Y(y+.5);
+    const size=Math.min(unit*(pos ? .94 : .98),large?140:82);
+    const tag=t('Column '+(x+1)+', row '+(y+1),'第 '+(x+1)+' 列，第 '+(y+1)+' 行');
+    targets+='<button type="button" class="node '+(pos?'':'tile')+'" data-x="'+x+'" data-y="'+y+'" aria-label="'+tag+'" style="left:'+x0/5+'%;top:'+y0/3.24+'%;width:'+size/5+'%;height:'+size/3.24+'%"></button>';
+  }
+  if(kind==='rect'){
+    art+=box(X(0),Y(0),unit*w,unit*h,'#e8f3ff');
+    if(!mini&&!view&&moves[focus]){
+      const [x,y,a,b]=moves[focus];
+      art+=box(X(x),Y(y),unit*(a-x),unit*(b-y),gold);
+    }
+    if(view&&l.groups[group]){
+      const g=l.groups[group];
+      for(let i=0;i<=w-g.w;i++)for(let j=0;j<=h-g.h;j++){
+        art+=box(X(i)+3,Y(j)+3,g.w*unit-6,g.h*unit-6,blue,'fill-opacity=".09"');
+      }
+    }
+    for(let i=0;i<=w;i++)art+=line(X(i),Y(0),X(i),Y(h),ink,mini?6:3.3);
+    for(let i=0;i<=h;i++)art+=line(X(0),Y(i),X(w),Y(i),ink,mini?6:3.3);
+    if(!mini&&!view&&moves[focus]){
+      const [x,y,a,b]=moves[focus];
+      art+=box(X(x),Y(y),unit*(a-x),unit*(b-y),'none','stroke="'+blue+'" stroke-width="7"');
+    }
+    if(view&&l.groups[group]){
+      const g=l.groups[group];let jn=0;
+      art+=box(X(0),Y(0),unit*g.w,unit*g.h,gold,'fill-opacity=".7" stroke="'+blue+'" stroke-width="6"');
+      for(let j=0;j<=h-g.h;j++)for(let i=0;i<=w-g.w;i++){
+        art+=dot(X(i)+unit*.23,Y(j)+unit*.23,14,blue)+mark(X(i)+unit*.23,Y(j)+unit*.23,++jn,17,'white');
+      }
+    }
+    for(let j=0;j<=h;j++)for(let i=0;i<=w;i++){
+      const sel=!mini&&same(start,[i,j]);
+      if(sel)art+=dot(X(i),Y(j),23,gold);
+      art+=dot(X(i),Y(j),mini?11:(sel?13:9),sel?blue:ink)+dot(X(i),Y(j),3.5,'white');
+      hit(i,j,true);
+    }
+  }else if(kind==='route'){
+    for(let i=0;i<=w;i++)art+=line(X(i),Y(0),X(i),Y(h),'#6282a0',mini?10:5);
+    for(let j=0;j<=h;j++)art+=line(X(0),Y(j),X(w),Y(j),'#6282a0',mini?10:5);
+    let prev=[0,0];
+    if(!view)for(const [x,y] of moves){
+      art+=line(X(prev[0]),Y(prev[1]),X(x),Y(y),blue,10);prev=[x,y]
+    }
+    for(let y=0;y<=h;y++)for(let x=0;x<=w;x++){
+      const a=X(x),b=Y(y),p=[x,y],blocked=has(l.blocked,p);
+      if(blocked){
+        art+=dot(a,b,20,'#fff3df')+line(a-11,b-11,a+11,b+11,'#aa3818',7)+line(a-11,b+11,a+11,b-11,'#aa3818',7);
+        continue;
+      }
+      const tag=(!x&&!y)?'A':(x===w&&y===h?'B':'');
+      const color=tag?gold:has(moves,p)&&!view?blue:'white';
+      art+=dot(a,b,tag||view||mini?20:12,color,'stroke="'+ink+'" stroke-width="3.5"');
+      if(view)art+=mark(a,b,l.values[y][x]);else if(tag)art+=mark(a,b,tag);
+      if(view&&tag)art+=mark(tag==='A'?a-35:a+35,b,tag,18);
+      if(x||y)hit(x,y,true);
+    }
+  }else{
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+      const solid=l.rows[y][x]==='#',marked=!view&&has(moves,[x,y]),missing=view&&kind==='mirror'&&has(l.missing,[x,y]);
+      const fill=solid?(marked?mint:blue):(marked||missing?gold:'white');
+      art+=box(X(x),Y(y),unit,unit,fill,'stroke="'+(solid?ink:'#9ab4c9')+'" stroke-width="'+(mini?5:1.7)+'"');
+      if(marked&&kind!=='fence')art+=mark(X(x+.5),Y(y+.5),moves.findIndex(a=>same(a,[x,y]))+1,Math.min(26,unit*.48));
+      if(missing)art+=mark(X(x+.5),Y(y+.5),'+',26);
+      if(kind==='mirror'?!solid:solid)hit(x,y,false,true);
+    }
+    if(kind==='mirror'){
+      art+=line(X(w/2),Y(0)-15,X(w/2),Y(h)+15,'white',7)+line(X(w/2),Y(0)-15,X(w/2),Y(h)+15,ink,4,'stroke-dasharray="7 8"')
+    }else if(kind==='fence'){
+      l.sides.forEach(([x,y,a,b],i)=>{
+        if(!view&&!moves.some(([u,v])=>Math.abs((x+a)/2-u-.5)+Math.abs((y+b)/2-v-.5)===.5))return;
+        art+=line(X(x),Y(y),X(a),Y(b),ink,10)+line(X(x),Y(y),X(a),Y(b),gold,6);
+        if(view)art+=dot(X((x+a)/2),Y((y+b)/2),12,gold)+mark(X((x+a)/2),Y((y+b)/2),i+1,15);
+      })
+    }else if(view){
+      l.rows.forEach((r,y)=>{art+=mark(X(w)+24,Y(y+.5),r.split('#').length-1,21)});
+    }
+  }
+  const alt=kind==='rect'?t(w+' columns, '+h+' rows',w+' 列 '+h+' 行'):kind==='route'?t(w+' steps across and '+h+' down. Blocked points (right,down) ',w+' 步向右，'+h+' 步向下。封闭点（右，下）')+l.blocked.map(p=>'('+p+')').join(', '):l.rows.map(row=>[...row].map(c=>c==='#'?t('blue','蓝'):t('empty','空')).join(' ')).join('. ');
+  return '<svg viewBox="0 0 500 324" '+(mini?'aria-hidden="true"':'role="img" aria-label="'+alt+'"')+'>'+art+'</svg>'+targets;
+}
+function move(x,y){
+  notice=null;
+  const p=[x,y];
+  if(q.kind==='rect'){
+    if(!start){start=p;focus=-1}
+    else if(same(start,p)){start=null;focus=log.length-1}
+    else if(start[0]===x||start[1]===y)notice=t('Try a dot in a different row and column.','试试不同行、不同列的点。');
+    else{
+      let [u,v]=start;const r=[Math.min(x,u),Math.min(y,v),Math.max(x,u),Math.max(y,v)];
+      const found=log.findIndex(m=>same(m,r));
+      if(found<0){log.push(r);focus=log.length-1}else{focus=found;notice=t('Already counted. Try another pair.','这个已经数过啦，试试另一对。')}
+      start=null;
+    }
+  }else if(q.kind==='route'){
+    const [u,v]=log[log.length-1]||[0,0];
+    if(x>=u&&y>=v&&x+y-u-v===1)log.push(p);
+    else notice=t('Move just one step right or down.','每次只能向右或向下走一步。');
+  }else{
+    const i=log.findIndex(m=>same(m,p));
+    if(i>=0)log.splice(i,1);else log.push(p)
+  }
+  board();
+}
+function board(){
+  const active=document.activeElement,keep=active?.classList.contains('node')?[active.dataset.x,active.dataset.y]:null;
+  $('canvas').innerHTML=paint(q);
+  let n=log.length, msg='',ct=label(n,'found','found','个已找到');
+  if(q.kind==='rect'){
+    msg=start?t('Now pick the opposite corner.','现在点它的对角。'):t('Tap two opposite corners to mark a rectangle.','点两个对角的圆点，框出一个长方形。');
+    if(n===q.answer)msg=t('Every rectangle found! Can you prove it?','找齐了！你能证明没有遗漏吗？')
+  }else if(q.kind==='route'){
+    const done=same(log[log.length-1],[q.w,q.h]);
+    ct=label(n,'step','steps','步');
+    msg=done?t('One route! Reset to trace another.','找到一条！重置再试另一条。'):t('Trace a route by tapping the next dot from A.','从 A 出发，依次点击下一个点。')
+  }else if(q.kind==='fence'){
+    n=q.sides.filter(([x,y,a,b])=>log.some(([u,v])=>Math.abs((x+a)/2-u-.5)+Math.abs((y+b)/2-v-.5)===.5)).length;
+    ct=label(n,'edge','edges','条边');msg=t('Tap a tile to trace its exposed edges.','点蓝砖，描出它露在外面的边。');
+  }else if(q.kind==='area'){
+    ct=label(n,'tile','tiles','块');msg=t('Tap the blue tiles to count them.','点蓝色小方格来数数。')
+  }else{
+    ct=label(n,'added','added','块已补');
+    msg=n===q.answer&&log.every(p=>has(q.missing,p))?t('Perfect mirror!','完全对称！'):t('Tap an empty square to add or remove a tile.','点击空格来补砖，点第二次撤回。')
+  }
+  if(proof){
+    ct=t('Answer · ','答案 · ')+q.answer;
+    msg=({rect:t('Numbers mark possible top-left corners for this size.','数字标出这个尺寸所有可用的左上角。'),fence:t('Every yellow segment is one exposed side.','每段黄色线代表一条外露边。'),area:t('The numbers on the right count each row.','右边的数字是每一行的蓝砖数。'),mirror:t('The plus signs show the missing partners.','加号处就是要补齐的位置。'),route:t('Each number counts ways to reach that dot.','每个数表示到达该点的走法。')})[q.kind]
+  }
+  $('status').textContent=(!proof&&notice)||msg;
+  $('counter').textContent=ct;
+  $('undo').disabled=proof||(!start&&!log.length);
+  $('clear').disabled=!proof&&!tip&&!start&&!log.length;
+  $('history').innerHTML=q.kind==='rect'&&!proof?log.map(([x,y,a,b],i)=>'<button data-item="'+i+'" class="'+(i===focus?'active':'')+'">'+(i+1)+' · '+(a-x)+'×'+(b-y)+'</button>').join(''):'';
+  if(keep)$('canvas').querySelector('[data-x="'+keep[0]+'"][data-y="'+keep[1]+'"]')?.focus({preventScroll:true});
+}
+function hints(){
+  $('hint').innerHTML=bulb+(tip?t('Hide hint','收起提示'):t('Get a hint','看提示'));
+  $('hint').setAttribute('aria-expanded',String(tip));
+  $('hinttext').hidden=!tip;
+  $('show').innerHTML=ticks+(proof?t('Keep exploring','继续尝试'):t('Show the proof','看解法'));
+  $('show').setAttribute('aria-expanded',String(proof));
+  $('solution').hidden=!proof;
+  $('sizes').innerHTML=proof&&q.groups?q.groups.map((g,i)=>'<button data-g="'+i+'" aria-pressed="'+(group===i)+'" class="'+(group===i?'active':'')+'">'+g.w+'×'+g.h+' · '+g.n+t(g.n===1?' way':' ways',' 种')+'</button>').join(''):'';
+}
+function draw(){
+  q=LESSONS[current];
+  document.documentElement.lang=lang?'zh-Hans':'en';
+  txt('lang','中文','English');$('lang').lang=lang?'en':'zh-Hans';
+  $('print').innerHTML=printIcon+t('Print pack','打印题包');
+  txt('series',DEMO?'Free math talks':'Week '+(1+Math.floor(current/5))+' · '+q.name[0],DEMO?'免费数学小课':'第 '+(1+Math.floor(current/5))+' 周 · '+q.name[1]);
+  txt('prev','Back','上一题');txt('next','Next','下一题');
+  $('position').textContent=(current+1)+' / '+LESSONS.length;
+  $('prev').disabled=current===0;$('next').disabled=current===LESSONS.length-1;
+  for(const field of ['prompt','rules','method','key'])$(field).textContent=choose(q[field]);
+  $('hinttext').textContent=choose(q.hint);
+  $('ask').textContent=t('One more · ','加一道 · ')+choose(q.follow);
+  $('total').textContent=t('Why it’s '+q.answer,'为什么是 '+q.answer+'？');
+  txt('clear','Reset','重置');txt('undo','Undo','撤销');
+  txt('sets',DEMO?'Three quick warm-ups':'Your four-week plan',DEMO?'三道热身题':'四周教学计划');
+  txt('note','Grades 3–5 · about 5 minutes each','小学三至五年级 · 每题约 5 分钟');
+  let html='';
+  LESSONS.forEach((l,i)=>{
+    if(i%5===0)html+=(DEMO?'':'<h3 class="weekname">'+t('Week ','第 ')+(1+Math.floor(i/5))+t('',' 周')+'</h3>')+'<div class="week '+(DEMO?'':'full')+'">';
+    html+='<button class="menuitem" aria-current="'+(i===current)+'" data-index="'+i+'">'+paint(l,true)+'<span><small>'+t('Talk ','第 ')+(i+1)+t('',' 题')+'</small>'+choose(l.name)+'</span></button>';
+    if(i%5===4||i===LESSONS.length-1)html+='</div>';
+  });
+  $('list').innerHTML=html;
+  txt('lead','Try it with your class','可以这样带学生讨论');
+  txt('plan','Give everyone a quiet minute. Ask partners to compare methods, then show the proof. Finish with the extra question and a reason for the answer.','先给学生一分钟独立思考。两人一组比较做法，展示证明，最后试试追问题，并请学生解释理由。');
+  txt('sheets','Pencil and paper','纸笔练习');
+  txt('format',DEMO?'Download three student challenges and a separate teacher key in one printable PDF.':'Print a week at a time. Open the teacher notes after pupils have had a go.',DEMO?'一份英文 PDF 包含三道学生练习和单独的教师答案页。':'配套英文讲义可按周打印。等学生先试一试，再打开教师答案。');
+  txt('printtitle','Choose a paper size','选择纸张大小');$('printblurb').textContent=$('format').textContent;
+  txt('close','Close','关闭');
+  for(const el of ['links','downloads'])$(el).innerHTML=LINKS.map(([name,url])=>'<a class="file" href="'+url+'">'+down+name+'</a>').join('');
+  txt('foot',DEMO?'Grid Finch · Free for home and classroom use':'Grid Finch · Single-educator edition',DEMO?'Grid Finch · 可免费供家庭与课堂使用':'Grid Finch · 单教师版');
+  txt('privacy','No student sign-in. Work stays on this device.','无需学生登录，答题内容留在本机。');
+  hints();board();
+}
+function select(i,scroll=false){
+  if(!LESSONS[i])return;
+  current=i;start=null;log=[];proof=tip=false;group=focus=-1;notice=null;
+  $('extra').open=false;
+  try{history.replaceState(null,'','#'+(i+1))}catch{}
+  draw();if(scroll){scrollTo(0,0);$('prompt').tabIndex=-1;$('prompt').focus({preventScroll:true})}
+}
+$('lang').onclick=()=>{lang=1-lang;notice=null;draw()};
+$('prev').onclick=()=>select(current-1);
+$('next').onclick=()=>select(current+1);
+$('clear').onclick=()=>select(current);
+$('undo').onclick=()=>{if(start)start=null;else log.pop();notice=null;focus=log.length-1;board()};
+$('canvas').onclick=e=>{const c=e.target.closest('.node');if(c)move(+c.dataset.x,+c.dataset.y)};
+$('list').onclick=e=>{const b=e.target.closest('[data-index]');if(b)select(+b.dataset.index,true)};
+$('history').onclick=e=>{const b=e.target.closest('[data-item]');if(b){focus=+b.dataset.item;notice=null;start=null;board();$('history').children[focus]?.focus({preventScroll:true})}};
+$('hint').onclick=()=>{tip=!tip;hints()};
+$('show').onclick=()=>{proof=!proof;group=proof?0:-1;start=null;notice=null;hints();board()};
+$('sizes').onclick=e=>{const c=e.target.closest('[data-g]');if(c){group=+c.dataset.g;hints();board();$('sizes').children[group].focus({preventScroll:true})}};
+$('print').onclick=()=>$('printdlg').showModal();
+$('close').onclick=()=>$('printdlg').close();
+document.addEventListener('keydown',e=>{
+  if($('printdlg').open||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowRight')select(current+1);
+  if(e.key==='ArrowLeft')select(current-1);
+});
+window.onhashchange=()=>select(Number(location.hash.slice(1))-1,true);
+draw();
+</script></body></html>
